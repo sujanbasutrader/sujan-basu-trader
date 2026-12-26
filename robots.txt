@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sujan-basu-trader.pages.dev/sitemap.xml
